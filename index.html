@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CourseHub</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">home-laptop</p>
+        <h1>CourseHub</h1>
+        <p class="subtitle">
+          Все курсы в одном месте. Открываешь — система сама говорит, что проходить дальше.
+        </p>
+      </div>
+
+      <div class="top-actions">
+        <button onclick="showTab('courses')">Курсы</button>
+        <button onclick="showTab('analytics')">Инфографика</button>
+        <button onclick="loadNext()">Что сейчас?</button>
+        <button onclick="loadHistory()">История</button>
+      </div>
+    </section>
+
+    <section class="panel" id="next-card">
+      <p class="muted">Нажми “Что сейчас?”, чтобы получить следующий шаг.</p>
+    </section>
+
+    <section id="tab-courses">
+      <section class="layout">
+        <section>
+          <div class="section-title">
+            <h2>Курсы</h2>
+            <button class="small-btn" onclick="loadCourses()">Обновить</button>
+          </div>
+
+          <div id="courses"></div>
+        </section>
+
+        <section>
+          <h2 id="form-title">Добавить курс</h2>
+
+          <form id="course-form" onsubmit="submitCourse(event)">
+            <input type="hidden" name="id" value="">
+
+            <input name="title" placeholder="Название курса" required>
+
+            <input name="category" placeholder="Категория: English / Japanese / Programming">
+
+            <input name="url" placeholder="Ссылка на курс">
+
+            <div class="row">
+              <input name="lessons_total" type="number" min="0" value="10" placeholder="Занятий всего">
+              <input name="lessons_done" type="number" min="0" value="0" placeholder="Занятий сделано">
+            </div>
+
+            <div class="row">
+              <input name="assignments_total" type="number" min="0" value="0" placeholder="Заданий всего">
+              <input name="assignments_done" type="number" min="0" value="0" placeholder="Заданий сделано">
+            </div>
+
+            <div class="row">
+              <input name="points_total" type="number" min="0" value="0" placeholder="Баллов всего">
+              <input name="points_done" type="number" min="0" value="0" placeholder="Баллов набрано">
+            </div>
+
+            <div class="row">
+              <input name="priority" type="number" min="1" max="5" value="3" placeholder="Приоритет 1-5">
+              <select name="status">
+                <option value="active">active</option>
+                <option value="paused">paused</option>
+                <option value="finished">finished</option>
+              </select>
+            </div>
+
+            <textarea name="next_action" placeholder="Следующее действие"></textarea>
+
+            <textarea name="notes" placeholder="Заметки"></textarea>
+
+            <div class="form-actions">
+              <button type="submit" id="submit-btn">Добавить курс</button>
+              <button type="button" onclick="resetForm()">Сбросить</button>
+            </div>
+          </form>
+        </section>
+      </section>
+    </section>
+
+    <section id="tab-analytics" class="hidden">
+      <div id="analytics"></div>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

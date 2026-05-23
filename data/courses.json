@@ -1,0 +1,53 @@
+[
+  {
+    "id": "system-programming",
+    "title": "Системное программирование",
+    "category": "Programming",
+    "url": "",
+    "lessons_total": 12,
+    "lessons_done": 2,
+    "assignments_total": 5,
+    "assignments_done": 0,
+    "points_total": 127,
+    "points_done": 0,
+    "priority": 5,
+    "status": "paused",
+    "next_action": "Пройти следующее занятие по системному программированию.",
+    "notes": "Курс состоит из 12 видеоуроков и 5 заданий.",
+    "last_touched": "2026-05-24T09:23:34"
+  },
+  {
+    "id": "91304f6b",
+    "title": "Контейнеризация с Docker",
+    "category": "Docker",
+    "url": "https://practicum.yandex.ru/profile/yc-devops-container/?from=profile_subscriptions-with-prof-recommendations",
+    "lessons_total": 5,
+    "lessons_done": 1,
+    "assignments_total": 0,
+    "assignments_done": 0,
+    "points_total": 0,
+    "points_done": 0,
+    "priority": 4,
+    "status": "paused",
+    "next_action": "Сделать следующий маленький шаг.",
+    "notes": "",
+    "last_touched": "2026-05-24T09:26:21"
+  },
+  {
+    "id": "b8fd635c",
+    "title": "Администрирование Linux",
+    "category": "Linux",
+    "url": "https://www.youtube.com/playlist?list=PLYl91BhaOf-kkXWweBzgOw555he6S7SUs",
+    "lessons_total": 102,
+    "lessons_done": 7,
+    "assignments_total": 0,
+    "assignments_done": 0,
+    "points_total": 0,
+    "points_done": 0,
+    "priority": 3,
+    "status": "paused",
+    "next_action": "Сделать следующий маленький шаг.",
+    "notes": "",
+    "last_touched": "2026-05-24T09:30:22"
+  }
+]

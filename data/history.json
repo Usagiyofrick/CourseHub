@@ -1,0 +1,77 @@
+[
+  {
+    "ts": "2026-05-24T09:06:40",
+    "type": "deleted",
+    "course_id": "english-basic",
+    "title": "English basic speaking patterns"
+  },
+  {
+    "ts": "2026-05-24T09:06:43",
+    "type": "deleted",
+    "course_id": "japanese-hiragana",
+    "title": "Japanese Hiragana"
+  },
+  {
+    "ts": "2026-05-24T09:06:45",
+    "type": "deleted",
+    "course_id": "korean-hangul",
+    "title": "Korean Hangul"
+  },
+  {
+    "ts": "2026-05-24T09:13:47",
+    "type": "created",
+    "course_id": "799b9884",
+    "title": "VKeducation"
+  },
+  {
+    "ts": "2026-05-24T09:22:54",
+    "type": "done_lesson",
+    "course_id": "system-programming",
+    "title": "Системное программирование"
+  },
+  {
+    "ts": "2026-05-24T09:23:13",
+    "type": "deleted",
+    "course_id": "korean-hangul",
+    "title": "Korean Hangul"
+  },
+  {
+    "ts": "2026-05-24T09:23:29",
+    "type": "deleted",
+    "course_id": "japanese-hiragana",
+    "title": "Japanese Hiragana"
+  },
+  {
+    "ts": "2026-05-24T09:23:34",
+    "type": "status",
+    "course_id": "system-programming",
+    "title": "Системное программирование",
+    "status": "paused"
+  },
+  {
+    "ts": "2026-05-24T09:26:10",
+    "type": "created",
+    "course_id": "91304f6b",
+    "title": "Контейнеризация с Docker"
+  },
+  {
+    "ts": "2026-05-24T09:26:21",
+    "type": "status",
+    "course_id": "91304f6b",
+    "title": "Контейнеризация с Docker",
+    "status": "paused"
+  },
+  {
+    "ts": "2026-05-24T09:30:16",
+    "type": "created",
+    "course_id": "b8fd635c",
+    "title": "Администрирование Linux"
+  },
+  {
+    "ts": "2026-05-24T09:30:22",
+    "type": "status",
+    "course_id": "b8fd635c",
+    "title": "Администрирование Linux",
+    "status": "paused"
+  }
+]
